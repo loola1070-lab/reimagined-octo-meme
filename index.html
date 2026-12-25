@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Finds Boutique | اكتشافات مختارة</title>
+<meta name="description" content="اكتشافات مختارة ومقارنة أسعار وعروض اليوم للمتسوقين في السعودية.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <p class="handle">@the_finds_edit12</p>
+  <h1>The Finds Boutique</h1>
+  <p class="tagline">اكتشافات مختارة، أسعار مقارنة، وروابط شراء جاهزة</p>
+  <nav class="tabs" aria-label="أقسام المتجر">
+    <button data-tab="home" class="active">الاكتشافات</button>
+    <button data-tab="deals">عروض اليوم</button>
+    <button data-tab="compare">المقارنات</button>
+  </nav>
+</header>
+<main>
+  <section id="tab-home">
+    <div class="controls">
+      <input id="search" type="search" placeholder="ابحث عن منتج أو ماركة…" aria-label="بحث">
+      <div id="categories" class="chips"></div>
+    </div>
+    <p id="count" class="count"></p>
+    <div id="grid" class="grid"></div>
+    <p id="empty" class="empty" hidden>ما لقينا منتج يطابق بحثك، جرّب كلمة ثانية.</p>
+  </section>
+  <section id="tab-deals" hidden>
+    <a class="shop-btn" href="https://link.amazon/B0heua1qU" target="_blank" rel="noopener sponsored">تسوق العروض</a>
+    <div id="deal"></div>
+  </section>
+  <section id="tab-compare" hidden>
+    <h2>قارن بين منتجين</h2>
+    <label>المنتج الأول<select id="compare-a"></select></label>
+    <label>المنتج الثاني<select id="compare-b"></select></label>
+    <div id="comparison" class="comparison"></div>
+  </section>
+</main>
+<div id="modal" class="modal" hidden>
+  <div class="modal-card">
+    <button id="modal-close" aria-label="إغلاق">✕</button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+<footer>
+  <p>قد نحصل على عمولة عند الشراء من بعض الروابط، بدون أي تكلفة إضافية عليك.</p>
+  <p>@the_finds_edit12</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

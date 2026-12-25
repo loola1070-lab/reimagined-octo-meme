@@ -1,0 +1,47 @@
+:root{--bg:#f7f1ea;--card:#fffaf4;--ink:#4a3a34;--muted:#8a7468;--rose:#c08a7e;--rose-dark:#a96f61;--line:#eadfd4}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+.hero{text-align:center;padding:28px 16px 8px}
+.handle{color:var(--rose-dark);font-weight:600;margin:0}
+h1{margin:6px 0;font-size:2rem}
+.tagline{color:var(--muted);margin:0 0 18px}
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.tabs button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:10px 18px;border-radius:999px;font-size:1rem;cursor:pointer}
+.tabs button.active{background:var(--rose);color:#fff;border-color:var(--rose)}
+main{max-width:1100px;margin:0 auto;padding:16px}
+.controls{display:grid;gap:12px;margin-bottom:8px}
+#search{padding:12px 16px;border:1px solid var(--line);border-radius:14px;font-size:1rem;background:#fff;width:100%}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips button{border:1px solid var(--line);background:var(--card);padding:8px 14px;border-radius:999px;cursor:pointer}
+.chips button.active{background:var(--rose);color:#fff}
+.count{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:1;object-fit:cover;background:#efe4d8}
+.card .body{padding:12px;display:grid;gap:6px;flex:1}
+.brand{color:var(--muted);font-size:.85rem}
+.name{font-weight:600;line-height:1.4}
+.price{font-size:1.1rem;font-weight:700}
+.old{color:var(--muted);text-decoration:line-through;font-size:.9rem}
+.off{color:var(--rose-dark);font-weight:700;font-size:.9rem}
+.actions{display:flex;gap:8px;margin-top:auto}
+.buy{flex:1;text-align:center;background:var(--rose);color:#fff;text-decoration:none;padding:10px;border-radius:12px;font-weight:600}
+.compare-btn{border:1px solid var(--rose);color:var(--rose-dark);background:transparent;border-radius:12px;padding:10px 14px;cursor:pointer}
+.shop-btn{display:block;text-align:center;background:var(--rose);color:#fff;text-decoration:none;padding:14px;border-radius:14px;font-size:1.1rem;font-weight:700;margin-bottom:16px}
+.deal-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.deal-card img,.deal-card video{width:100%;max-height:420px;object-fit:cover;border-radius:14px}
+select{width:100%;padding:12px;border:1px solid var(--line);border-radius:12px;font-size:1rem;background:#fff;margin:6px 0 14px}
+.comparison{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.compare-col{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:14px}
+.compare-col.cheaper{border-color:var(--rose)}
+.compare-col img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px}
+.badge{display:inline-block;background:var(--rose);color:#fff;padding:4px 12px;border-radius:999px;font-weight:700}
+.modal{position:fixed;inset:0;background:rgba(60,40,32,.5);display:flex;align-items:flex-end;justify-content:center;z-index:10}
+.modal[hidden]{display:none}
+.modal-card{background:var(--card);width:100%;max-width:560px;max-height:92vh;overflow:auto;border-radius:22px 22px 0 0;padding:18px;position:relative}
+#modal-close{position:absolute;inset-inline-end:14px;top:14px;border:0;background:#fff;border-radius:50%;width:36px;height:36px;cursor:pointer}
+.modal-card img{width:100%;border-radius:16px}
+.disclosure{color:var(--muted);font-size:.9rem}
+footer{text-align:center;color:var(--muted);padding:28px 16px}
+.empty{text-align:center;color:var(--muted);padding:32px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}.modal{align-items:center}.modal-card{border-radius:22px}}
